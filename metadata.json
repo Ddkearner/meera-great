@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Meera AI: Your Personal Assistant",
+  "description": "Engage in a natural conversation with Meera, your personal AI assistant, or bring your creative visions to life by editing images with simple text commands.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
